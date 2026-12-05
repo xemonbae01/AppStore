@@ -7,7 +7,7 @@
 It doesn't host any video itself — you install extensions to add sources, then search and watch everything from one app. Bleach, The Mentalist, movies, series, anime — all in one library.
 
 - Package: `com.lagradost.moviespace`
-- Version: 4.9.1 (v68)
+- Version: 4.9.2 (v69) — fixes the black screen on first open
 - Size: ~74 MB
 - Official release build, signed with Redwan's keystore — it installs cleanly and updates over the previous release.
 
